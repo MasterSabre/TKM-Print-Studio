@@ -1,0 +1,81 @@
+[
+  {
+    "id": "101",
+    "name": "DEMO 01 - Identificação de produto",
+    "roll": "P",
+    "widthDots": [
+      480
+    ],
+    "heightDots": [
+      320
+    ],
+    "placeholders": [
+      "kprodutok",
+      "kcodinternok"
+    ],
+    "portalSpeed": 6,
+    "portalDarkness": 18,
+    "portalQuantity": 1,
+    "template": "^XA^PW480^LL320^CI28^FO15,12^A0N,24,24^FDPRODUTO DEMO^FS^FO15,52^A0N,26,26^FDkprodutok^FS^FO15,100^GB450,2,2^FS^FO15,118^A0N,22,22^FDkcodinternok^FS^FO15,160^BY2^BCN,72,Y,N,N^FDkcodinternok^FS^PQ1^XZ",
+    "layoutNote": "Modelo fictício criado para demonstração; sem valor comercial."
+  },
+  {
+    "id": "102",
+    "name": "DEMO 02 - Identificação de caixa",
+    "roll": "G",
+    "widthDots": [
+      832
+    ],
+    "heightDots": [
+      440
+    ],
+    "placeholders": [
+      "kprodutok",
+      "kcodinternok"
+    ],
+    "portalSpeed": 6,
+    "portalDarkness": 18,
+    "portalQuantity": 1,
+    "template": "^XA^PW832^LL440^CI28^FO24,20^A0N,36,36^FDLOGISTICA DEMO^FS^FO24,68^GB780,3,3^FS^FO24,90^A0N,30,30^FDkprodutok^FS^FO24,160^A0N,24,24^FDCODIGO: kcodinternok^FS^FO24,210^BY3^BCN,100,Y,N,N^FDkcodinternok^FS^FO24,380^A0N,22,22^FDSEM VALOR COMERCIAL^FS^PQ1^XZ",
+    "layoutNote": "Modelo fictício criado para demonstração; sem valor comercial."
+  },
+  {
+    "id": "103",
+    "name": "DEMO 03 - Controle de lote",
+    "roll": "P",
+    "widthDots": [
+      480
+    ],
+    "heightDots": [
+      480
+    ],
+    "placeholders": [
+      "kprodutok",
+      "kcodinternok"
+    ],
+    "portalSpeed": 6,
+    "portalDarkness": 18,
+    "portalQuantity": 1,
+    "template": "^XA^PW480^LL480^CI28^FO16,18^A0N,30,30^FDLOTE DEMO^FS^FO16,65^GB448,3,3^FS^FO16,92^A0N,26,26^FDkprodutok^FS^FO16,150^A0N,24,24^FDkcodinternok^FS^FO16,200^GB448,240,2^FS^FO30,224^A0N,20,20^FDConferencia: __________^FS^FO30,300^A0N,20,20^FDDemonstracao^FS^PQ1^XZ",
+    "layoutNote": "Modelo fictício criado para demonstração; sem valor comercial."
+  },
+  {
+    "id": "104",
+    "name": "DEMO 04 - Numeração sequencial",
+    "roll": "P",
+    "widthDots": [
+      480
+    ],
+    "heightDots": [
+      320
+    ],
+    "placeholders": [
+      "ksequencialk"
+    ],
+    "portalSpeed": 6,
+    "portalDarkness": 18,
+    "portalQuantity": 1,
+    "template": "^XA^PW480^LL320^CI28^FO16,16^A0N,28,28^FDSEQUENCIA DEMO^FS^FO16,65^GB448,3,3^FS^FO20,100^A0N,110,110^FDksequencialk^FS^FO16,265^A0N,22,22^FDSEM VALOR COMERCIAL^FS^PQ1^XZ",
+    "layoutNote": "Modelo fictício criado para demonstração; sem valor comercial."
+  }
+]

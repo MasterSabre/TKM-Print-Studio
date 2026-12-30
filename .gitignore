@@ -1,0 +1,12 @@
+node_modules/
+dist-local/
+demo-data/
+lab-data/
+hardware-validation-data/
+local-overrides/
+__pycache__/
+*.sqlite3
+*.log
+.env*
+*.exe
+*.zip
